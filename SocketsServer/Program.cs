@@ -21,6 +21,7 @@ switch (command)
     default:
         Console.WriteLine("""
             run - starts server;
+            connect - connects as client to server;
             """);
         break;
 }
